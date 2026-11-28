@@ -81,7 +81,7 @@
 - Building projects with **TypeScript** and **C++**
 - Growing my open source contributions
 - Continuing competing with Greenpower team Habs Powerstike in the 26/27 racing season 
-- Competing with Cansat team Habs Horizons in the 26/27 season
+- Competing with Cansat team Habs PH8SED in the 26/27 season
 
 
 </td>
